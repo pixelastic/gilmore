@@ -1,3 +1,14 @@
+## v1.5.0
+
+[compare changes](https://github.com/pixelastic/gilmore/compare/v1.4.3...v1.5.0)
+
+### Bug Fixes
+
+- **run:** Fix `globalConfig: false` correctly setting default values
+  ([004ba9b](https://github.com/pixelastic/gilmore/commit/004ba9b))
+- **commit:** Propagate git error details and expose stdout/stderr
+  ([3d7c454](https://github.com/pixelastic/gilmore/commit/3d7c454))
+
 ## v1.4.3
 
 [compare changes](https://github.com/pixelastic/gilmore/compare/v1.4.2...v1.4.3)
