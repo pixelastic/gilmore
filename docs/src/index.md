@@ -32,6 +32,6 @@ option object as the second argument.
 
 The accepted options are as follow:
 
-| Name           | Default value | Description                                       |
-| -------------- | ------------- | ------------------------------------------------- |
-| `globalConfig` | `true`        | Set to `false` to not inherit from `~/.gitconfig` |
+| Name           | Default value | Description                                                                                 |
+| -------------- | ------------- | ------------------------------------------------------------------------------------------- |
+| `globalConfig` | `true`        | Set to `false` to ignore host and system git config and fall back to the `Gilmore` identity |
